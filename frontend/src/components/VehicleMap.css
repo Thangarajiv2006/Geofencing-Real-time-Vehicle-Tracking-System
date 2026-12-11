@@ -1,0 +1,40 @@
+.vehicle-map-shell {
+  isolation: isolate;
+  z-index: 0;
+}
+
+.vehicle-map {
+  position: relative;
+  z-index: 0;
+}
+
+.vehicle-map .leaflet-container {
+  font-family: "IBM Plex Sans Variable", sans-serif;
+}
+
+.vehicle-map .leaflet-control-zoom a {
+  color: #e2e8f0 !important;
+  background: rgba(17, 19, 21, 0.94) !important;
+  border-color: rgba(255, 255, 255, 0.12) !important;
+}
+
+.vehicle-map .leaflet-control-attribution {
+  color: #cbd5e1 !important;
+  background: rgba(17, 19, 21, 0.75) !important;
+}
+
+.vehicle-map .leaflet-control-attribution a {
+  color: #34d399 !important;
+}
+
+.vehicle-map .leaflet-tooltip {
+  color: #f1f5f9;
+  background: rgba(17, 19, 21, 0.94);
+  border: 1px solid rgba(255, 255, 255, 0.12);
+  border-radius: 0.4rem;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.3);
+}
+
+.vehicle-map .leaflet-tooltip-top::before {
+  border-top-color: rgba(17, 19, 21, 0.94);
+}
